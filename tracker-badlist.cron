@@ -1,0 +1,2 @@
+# Weekly refresh of the malicious BitTorrent tracker blocklist (Mondays 04:00)
+0 4 * * 1 root /usr/local/bin/update-tracker-badlist.sh
